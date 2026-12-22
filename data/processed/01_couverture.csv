@@ -1,0 +1,16 @@
+indicateur,sexe,mesures,pays,debut,fin
+bonne_sante,Ensemble,459,17,1990,2016
+depense,Ensemble,701,17,1970,2015
+esperance,Ensemble,459,17,1990,2016
+hypertension,Femmes,697,17,1975,2015
+hypertension,Hommes,697,17,1975,2015
+incapacite,Ensemble,459,17,1990,2016
+obesite,Femmes,680,17,1975,2014
+obesite,Hommes,680,17,1975,2014
+poumon,Femmes,1085,17,1950,2020
+poumon,Hommes,1085,17,1950,2020
+survie_colon,Ensemble,44,15,1999,2009
+survie_poumon,Ensemble,44,15,1999,2009
+survie_sein,Ensemble,44,15,1999,2009
+tabac,Femmes,561,17,1980,2012
+tabac,Hommes,561,17,1980,2012

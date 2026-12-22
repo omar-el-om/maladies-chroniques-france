@@ -1,0 +1,16 @@
+indicateur,libelle,unite,sexe,debut,fin,nb_pays,france_debut,france_fin,mediane_debut,mediane_fin,rang_debut,rang_fin
+bonne_sante,Espérance de vie en bonne santé,années,Ensemble,1990,2016,17,67.39,71.71,66.31,70.7,3,4
+depense,Dépenses de santé par habitant,dollars internationaux de 2010,Ensemble,1995,2015,17,2965.8229,4027.949,2334.5471,4451.1826,4,11
+esperance,Espérance de vie,années,Ensemble,1990,2016,17,77.16,82.34,75.99,81.64,3,3
+hypertension,Hypertension,% des adultes,Femmes,1975,2015,17,34.9154,16.43,31.432,14.7673,14,13
+hypertension,Hypertension,% des adultes,Hommes,1975,2015,17,46.1933,27.6726,40.8328,24.1252,16,15
+incapacite,Années vécues avec une incapacité,années,Ensemble,1990,2016,17,9.77,10.64,9.69,10.7,10,7
+obesite,Obésité,% des adultes,Femmes,1975,2014,17,10.1,21.9,7.9,20.3,13,12
+obesite,Obésité,% des adultes,Hommes,1975,2014,17,7.5,22.0,6.7,21.9,15,10
+poumon,Mortalité par cancer du poumon,décès pour 100 000,Femmes,1990,2015,17,5.69,13.91,9.28,16.54,3,7
+poumon,Mortalité par cancer du poumon,décès pour 100 000,Hommes,1990,2015,17,51.93,40.95,54.59,33.41,6,14
+survie_colon,"Survie à 5 ans, cancer du côlon",%,Ensemble,2004,2009,15,59.7,59.8,59.4,61.8,7,11
+survie_poumon,"Survie à 5 ans, cancer du poumon",%,Ensemble,2004,2009,15,13.9,13.6,12.2,14.7,6,9
+survie_sein,"Survie à 5 ans, cancer du sein",%,Ensemble,2004,2009,15,86.5,86.9,84.0,85.3,1,1
+tabac,Tabagisme quotidien,%,Femmes,1980,2012,17,16.9,23.7,24.7,19.3,2,14
+tabac,Tabagisme quotidien,%,Hommes,1980,2012,17,41.0,31.2,38.3,25.6,14,15
